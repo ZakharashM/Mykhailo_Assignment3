@@ -6,16 +6,10 @@ deposit_account = {
 "is_active": True
 }
 
-# b = deposit_account.get("balance")
-# c = deposit_account.get("interest_rate")
-# d = b*c
-# print(d)
-
-# deposit_account["balance"] = 5400.0
-# print(deposit_account)
-
-# deposit_account["last_update_type"] = "interest accrual"
-# print(deposit_account)
-
+b = deposit_account.get("balance")
+c = deposit_account.get("interest_rate")
+d = b*c
+deposit_account["balance"] = b + d
+deposit_account["last_update_type"] = "interest accrual"
 deposit_account["is_active"] = False
 print(deposit_account)
