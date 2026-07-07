@@ -18,10 +18,16 @@ def get_department_stats(employee_list, target_dept):
   salaries = 0
   for j in filtered_employees:
       salaries = salaries + j["salary"]
-  avg_salary = salaries / len(employee_list)
+  average_salary = salaries / len(filtered_employees)
   max_salary = filtered_employees[0]["salary"]
   max_earner = filtered_employees[0]["name"]
   for m in filtered_employees:
-      if m["salary"] > max.salary:
+      if m["salary"] > max_salary:
           max_salary = m["salary"]
           max_earner = m["name"]
+  return {
+      "department": target_dept,
+      "average_salary": average_salary,
+      "max_earner": max_earner,
+      "count" : len(filtered_employees)
+  }
