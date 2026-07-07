@@ -14,5 +14,8 @@ deposit_account = {
 # deposit_account["balance"] = 5400.0
 # print(deposit_account)
 
-deposit_account["last_update_type"] = "interest accrual"
+# deposit_account["last_update_type"] = "interest accrual"
+# print(deposit_account)
+
+deposit_account["is_active"] = False
 print(deposit_account)
