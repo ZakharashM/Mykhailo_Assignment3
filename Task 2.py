@@ -11,5 +11,8 @@ deposit_account = {
 # d = b*c
 # print(d)
 
-deposit_account["balance"] = 5400.0
+# deposit_account["balance"] = 5400.0
+# print(deposit_account)
+
+deposit_account["last_update_type"] = "interest accrual"
 print(deposit_account)
