@@ -7,6 +7,13 @@ book_profile = {
 "city": "Київ"
 }
 }
+
 # print(book_profile["title"])
 # print(book_profile["author"])
-print(book_profile["publisher_info"]["name"])
+
+# print(book_profile["publisher_info"]["name"])
+
+a = book_profile["title"]
+b = book_profile["author"]
+c = book_profile["publisher_info"]["city"]
+print(f"Книга {a} автора {b} була видана у місті {c}.")
