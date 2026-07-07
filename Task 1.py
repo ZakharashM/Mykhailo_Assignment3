@@ -13,7 +13,10 @@ book_profile = {
 
 # print(book_profile["publisher_info"]["name"])
 
-a = book_profile["title"]
-b = book_profile["author"]
-c = book_profile["publisher_info"]["city"]
-print(f"Книга {a} автора {b} була видана у місті {c}.")
+# a = book_profile["title"]
+# b = book_profile["author"]
+# c = book_profile["publisher_info"]["city"]
+# print(f"Книга {a} автора {b} була видана у місті {c}.")
+
+d = book_profile.get("year", "Рік видання невідомий")
+print(d)
