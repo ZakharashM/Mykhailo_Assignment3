@@ -7,5 +7,6 @@ book_profile = {
 "city": "Київ"
 }
 }
-print(book_profile["title"])
-print(book_profile["author"])
+# print(book_profile["title"])
+# print(book_profile["author"])
+print(book_profile["publisher_info"]["name"])
