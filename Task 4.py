@@ -27,7 +27,9 @@ def get_department_stats(employee_list, target_dept):
           max_earner = m["name"]
   return {
       "department": target_dept,
-      "average_salary": average_salary,
+      "average_salary": round(average_salary, 2),
       "max_earner": max_earner,
       "count" : len(filtered_employees)
   }
+print(get_department_stats(employees,"IT"))
+print(get_department_stats(employees,"Marketing"))
