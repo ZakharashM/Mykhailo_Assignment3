@@ -9,4 +9,9 @@ passing_score = 60 # Прохідний бал
 for i in exam_results:
     name = i["student_name"]
     score = i["score"]
-    print(f"{name}: {score}")
+    i["passed"] = ""
+    if score >= passing_score:
+        i["passed"] = True
+    else:
+        i["passed"] = False
+print(exam_results)
