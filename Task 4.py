@@ -1,0 +1,27 @@
+employees = [
+{"name": "Олена", "department": "Marketing", "salary":
+25000},
+{"name": "Ігор", "department": "IT", "salary": 55000},
+{"name": "Наталія", "department": "Marketing", "salary":
+28000},
+{"name": "Олег", "department": "HR", "salary": 22000},
+{"name": "Андрій", "department": "IT", "salary": 48000},
+{"name": "Марія", "department": "IT", "salary": 52000},
+]
+
+def get_department_stats(employee_list, target_dept):
+  filtered_employees = []
+  for i in employee_list:
+      if i["department"] == target_dept:
+          filtered_employees.append(i)
+
+  salaries = 0
+  for j in filtered_employees:
+      salaries = salaries + j["salary"]
+  avg_salary = salaries / len(employee_list)
+  max_salary = filtered_employees[0]["salary"]
+  max_earner = filtered_employees[0]["name"]
+  for m in filtered_employees:
+      if m["salary"] > max.salary:
+          max_salary = m["salary"]
+          max_earner = m["name"]
