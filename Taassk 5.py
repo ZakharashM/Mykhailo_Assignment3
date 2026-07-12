@@ -23,4 +23,8 @@ for sale in sales_data:
         }
     category_report[category]["total_revenue"] = category_report[category]["total_revenue"] + sale["quantity"]*sale["price"]
     category_report[category]["total_items_sold"] = category_report[category]["total_items_sold"] + sale["quantity"]
-print(category_report)
+for category in category_report:
+    print(category)
+    print(f"total revenue : {category_report[category]["total_revenue"]}")
+    print(f"total items sold : {category_report[category]["total_items_sold"]}")
+    print()
