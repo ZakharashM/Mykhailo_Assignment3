@@ -13,3 +13,7 @@ deposit_account["balance"] = b + d
 deposit_account["last_update_type"] = "interest accrual"
 deposit_account["is_active"] = False
 print(deposit_account)
+if deposit_account["is_active"] == False:
+    print("Клієнт більше не користується послугами банку")
+else:
+    print("Клієнт все ще користується послугами банку")
